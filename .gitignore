@@ -1,0 +1,7 @@
+node_modules/
+out/
+data/
+*.class
+sources.txt
+.DS_Store
+Thumbs.db

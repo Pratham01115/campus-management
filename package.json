@@ -1,0 +1,9 @@
+{
+  "name": "campus-management-portal",
+  "version": "1.0.0",
+  "description": "College Campus Management System with Java OOP architecture and Node.js live runtime",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
